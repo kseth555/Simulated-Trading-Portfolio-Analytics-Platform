@@ -2,7 +2,7 @@
 
 A production-grade Spring Boot backend for virtual stock trading simulation, portfolio management, and AI-powered investment decision support.
 
-## 🎯 Purpose
+##  Purpose
 
 This platform provides a comprehensive trading simulation environment with:
 - **Virtual Trading** - Buy/sell securities with real market data
@@ -14,7 +14,7 @@ This platform provides a comprehensive trading simulation environment with:
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
 ### Trading & Portfolio
 - Real-time buy/sell execution with quote locking
@@ -48,7 +48,7 @@ This platform provides a comprehensive trading simulation environment with:
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ### Layered Structure
 ```
@@ -72,7 +72,7 @@ Controllers (HTTP) → Services (Business Logic) → Repositories (Data Access) 
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 **Core**: Java 21, Spring Boot 3, Maven  
 **Data**: PostgreSQL, Spring Data JPA, Hibernate  
@@ -83,7 +83,7 @@ Controllers (HTTP) → Services (Business Logic) → Repositories (Data Access) 
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 src/main/java/com/tradingsim/platform/
@@ -107,7 +107,7 @@ src/main/resources/
 
 ---
 
-## 🔌 API Endpoints Summary
+##  API Endpoints Summary
 
 ### Authentication
 ```
@@ -154,7 +154,7 @@ GET    /api/decision-support/{portfolioId}?symbol=AAPL    Unified recommendation
 
 ---
 
-## 🔒 Security
+##  Security
 
 - **Authentication**: JWT tokens with HS256 signature
 - **Authorization**: Role-based access control (USER, ADMIN)
@@ -165,7 +165,7 @@ GET    /api/decision-support/{portfolioId}?symbol=AAPL    Unified recommendation
 
 ---
 
-## 📊 Caching
+##  Caching
 
 - **Quote Cache**: 45-second TTL (cache-aside pattern)
 - **Analytics Cache**: 1-hour TTL for calculation results
@@ -174,7 +174,7 @@ GET    /api/decision-support/{portfolioId}?symbol=AAPL    Unified recommendation
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 ```
@@ -221,7 +221,7 @@ curl http://localhost:8080/actuator/health
 
 ---
 
-## ▶️ Running the Application
+##  Running the Application
 
 ### Maven
 ```bash
@@ -252,7 +252,7 @@ docker run -p 8080:8080 \
 
 ---
 
-## ⚙️ Configuration
+##  Configuration
 
 ### Key Settings (application.yml)
 ```yaml
@@ -279,7 +279,7 @@ app:
 
 ---
 
-## 👨‍💻 Development
+## Development
 
 ### Adding a New Endpoint
 
@@ -307,7 +307,7 @@ spring:
 
 ---
 
-## 📊 Monitoring
+##  Monitoring
 
 ### Actuator Endpoints
 ```bash
@@ -318,7 +318,7 @@ curl http://localhost:8080/actuator/metrics     # Metrics
 
 ---
 
-## 🚢 Production Deployment
+##  Production Deployment
 
 **Pre-deployment Checklist:**
 - ✅ Update JWT secret to strong random value
@@ -342,7 +342,7 @@ SPRING_PROFILES_ACTIVE=prod
 
 ---
 
-## 📚 External Resources
+##  External Resources
 
 - [Spring Boot Docs](https://spring.io/projects/spring-boot)
 - [Spring Security](https://spring.io/projects/spring-security)
