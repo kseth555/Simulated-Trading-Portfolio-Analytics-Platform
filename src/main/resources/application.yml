@@ -1,0 +1,47 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: trading-platform
+  datasource:
+    url: jdbc:postgresql://localhost:5432/trading_platform
+    username: postgres
+    password: 12345
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+
+app:
+  jwt:
+    secret: replace-with-very-long-256-bit-secret-key
+    expiration-minutes: 120
+  market-data:
+    cache-ttl-seconds: 45
+    request-timeout-ms: 4000
+    preferred-provider: upstox
+    upstox-base-url: https://api.upstox.com/v2
+    upstox-api-key: ""
+    upstox-access-token: ""
+  news:
+    rss-base-url: https://news.google.com/rss/search
+    max-headlines: 5
+  ai:
+    openai-api-key: ""
+    openai-model: gpt-4o-mini
+  rate-limit:
+    requests-per-minute: 120
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
